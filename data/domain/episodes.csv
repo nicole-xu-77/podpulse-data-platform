@@ -1,0 +1,1494 @@
+episode_id,show_id,episode_title,episode_duration_sec
+5001,201,Ep. 1: The Honest Review,2690
+5002,201,Ep. 2: A Conversation About Trust,1790
+5003,201,Ep. 3: Unfiltered,2530
+5004,201,Ep. 4: A Deep Dive into Sourdough,1450
+5005,201,Ep. 5: Listener Mailbag,2060
+5006,201,Ep. 6: A Deep Dive into Sourdough,2210
+5007,202,Ep. 1: Letters from Listeners,1270
+5008,202,Ep. 2: Behind the Mixing Desk,690
+5009,202,Ep. 3: The Case for Slow Mornings,1960
+5010,202,Ep. 4: What Makes a Good Question,2560
+5011,202,Ep. 5: The Science of Focus,3090
+5012,202,Ep. 6: The Honest Review,1740
+5013,202,Ep. 7: What Makes a Good Question,3120
+5014,202,Ep. 8: The Case for Slow Mornings,1110
+5015,202,Ep. 9: How We Learn Languages,5640
+5016,203,Ep. 1: Letters from Listeners,2890
+5017,203,Ep. 2: Courtroom Confessions,2860
+5018,203,Ep. 3: Chasing the Final Whistle,1920
+5019,203,Ep. 4: A Deep Dive into Sourdough,3480
+5020,203,Ep. 5: The Case Reopened,2320
+5021,203,Ep. 6: Ten Questions with a Founder,1860
+5022,203,Ep. 7: Why Sleep Beats Hustle,2910
+5023,203,Ep. 8: Listener Mailbag,3890
+5024,203,Ep. 9: Ten Years Later,3410
+5025,203,Ep. 10: What Makes a Good Question,2450
+5026,203,Ep. 11: The Case Reopened,2130
+5027,203,Ep. 12: The Truth About Data Privacy,2090
+5028,203,Ep. 13: The Algorithm Made Me Do It,2910
+5029,203,Ep. 14: How Podcasts Get Made,2660
+5030,203,Ep. 15: When Experts Disagree,1140
+5031,203,Ep. 16: Chasing the Final Whistle,2900
+5032,203,Ep. 17: Unfiltered,2740
+5033,203,Ep. 18: Stories from the Archive,3410
+5034,203,Ep. 19: How We Learn Languages,1270
+5035,204,Ep. 1: Mind Over Marathon,5090
+5036,204,Ep. 2: Inside a Failed Launch,1980
+5037,204,Ep. 3: The Last Interview,1570
+5038,204,Ep. 4: Beginner's Guide,1400
+5039,204,Ep. 5: The Algorithm Made Me Do It,3570
+5040,204,Ep. 6: Lessons from the Road,3920
+5041,204,Ep. 7: Lessons from the Road,2000
+5042,204,Ep. 8: Beginner's Guide,1980
+5043,205,Ep. 1: Courtroom Confessions,730
+5044,205,Ep. 2: Off the Record,2220
+5045,205,Ep. 3: A Brief History of Money,3470
+5046,205,Ep. 4: Ten Questions with a Founder,4040
+5047,205,Ep. 5: Why Sleep Beats Hustle,3470
+5048,205,Ep. 6: Inside a Failed Launch,2340
+5049,205,Ep. 7: Mind Over Marathon,3780
+5050,205,Ep. 8: Courtroom Confessions,3300
+5051,205,Ep. 9: Unfiltered,1690
+5052,205,Ep. 10: Unfiltered,1440
+5053,205,Ep. 11: The Honest Review,2400
+5054,205,Ep. 12: A Deep Dive into Sourdough,2840
+5055,206,Ep. 1: Chasing the Final Whistle,1060
+5056,206,Ep. 2: Behind the Mixing Desk,4450
+5057,206,Ep. 3: How Podcasts Get Made,3600
+5058,206,Ep. 4: Ask Me Anything,2390
+5059,206,Ep. 5: A Conversation About Trust,3790
+5060,206,Ep. 6: What Nobody Tells You About Burnout,2560
+5061,207,"Ep. 1: Small Habits, Big Changes",3920
+5062,207,Ep. 2: Cold Open: The Missing Tape,2430
+5063,207,Ep. 3: The Science of Focus,2380
+5064,207,Ep. 4: Mind Over Marathon,2010
+5065,207,Ep. 5: Courtroom Confessions,2480
+5066,207,Ep. 6: The Case for Slow Mornings,1490
+5067,207,Ep. 7: Why Sleep Beats Hustle,3440
+5068,208,Ep. 1: The Honest Review,2170
+5069,208,Ep. 2: Letters from Listeners,2100
+5070,208,Ep. 3: Off the Record,920
+5071,208,Ep. 4: How We Learn Languages,3580
+5072,209,Ep. 1: What Makes a Good Question,4150
+5073,209,Ep. 2: Why Sleep Beats Hustle,1930
+5074,209,Ep. 3: Off the Record,5670
+5075,209,Ep. 4: The Truth About Data Privacy,2110
+5076,210,Ep. 1: The Last Interview,2440
+5077,210,Ep. 2: Unfiltered,2890
+5078,210,Ep. 3: The Truth About Data Privacy,3510
+5079,210,Ep. 4: Building in Public,1760
+5080,210,Ep. 5: Letters from Listeners,1800
+5081,210,Ep. 6: Unfiltered,2510
+5082,210,Ep. 7: Inside a Failed Launch,3300
+5083,210,Ep. 8: The Money Episode,4310
+5084,210,Ep. 9: Inside a Failed Launch,1720
+5085,210,Ep. 10: A Brief History of Money,1250
+5086,211,Ep. 1: The Science of Focus,2750
+5087,211,Ep. 2: Courtroom Confessions,2970
+5088,211,Ep. 3: When Experts Disagree,2390
+5089,211,Ep. 4: The Last Interview,3010
+5090,211,Ep. 5: Building in Public,3890
+5091,211,Ep. 6: The Last Interview,6790
+5092,211,Ep. 7: The Algorithm Made Me Do It,1510
+5093,211,Ep. 8: When Experts Disagree,1610
+5094,211,Ep. 9: The Overnight Shift,3830
+5095,211,Ep. 10: Inside a Failed Launch,2250
+5096,211,Ep. 11: The Case for Slow Mornings,1660
+5097,211,Ep. 12: The Science of Focus,3580
+5098,211,Ep. 13: Listener Mailbag,2130
+5099,211,Ep. 14: The Last Interview,3150
+5100,211,Ep. 15: A Deep Dive into Sourdough,2150
+5101,211,Ep. 16: The Money Episode,2410
+5102,211,Ep. 17: Cold Open: The Missing Tape,5030
+5103,211,Ep. 18: How Podcasts Get Made,3120
+5104,211,Ep. 19: The Algorithm Made Me Do It,2190
+5105,211,Ep. 20: Why Sleep Beats Hustle,1740
+5106,211,Ep. 21: Lessons from the Road,2590
+5107,211,Ep. 22: The Honest Review,1260
+5108,211,Ep. 23: Stories from the Archive,2310
+5109,211,Ep. 24: Mind Over Marathon,1900
+5110,211,Ep. 25: Why Sleep Beats Hustle,2970
+5111,211,Ep. 26: Stories from the Archive,4450
+5112,211,Ep. 27: Inside a Failed Launch,2480
+5113,211,Ep. 28: When Experts Disagree,1570
+5114,211,Ep. 29: Ten Years Later,2410
+5115,211,Ep. 30: Behind the Mixing Desk,1290
+5116,211,Ep. 31: A Deep Dive into Sourdough,2070
+5117,211,Ep. 32: Unfiltered,2890
+5118,211,Ep. 33: Stories from the Archive,1840
+5119,211,Ep. 34: The Honest Review,2960
+5120,211,Ep. 35: Off the Record,650
+5121,211,Ep. 36: The Money Episode,1920
+5122,212,Ep. 1: The Last Interview,1120
+5123,212,Ep. 2: A Brief History of Money,2520
+5124,212,Ep. 3: The Overnight Shift,1700
+5125,212,Ep. 4: Courtroom Confessions,2400
+5126,212,Ep. 5: Beginner's Guide,4990
+5127,212,Ep. 6: Unfiltered,2310
+5128,212,Ep. 7: Ten Years Later,4410
+5129,212,Ep. 8: The Money Episode,3230
+5130,212,Ep. 9: Cold Open: The Missing Tape,1790
+5131,213,Ep. 1: The Last Interview,2990
+5132,213,Ep. 2: Lessons from the Road,920
+5133,213,Ep. 3: A Conversation About Trust,2340
+5134,213,Ep. 4: Cold Open: The Missing Tape,4960
+5135,213,Ep. 5: The Case Reopened,2590
+5136,213,Ep. 6: The Algorithm Made Me Do It,1750
+5137,213,Ep. 7: The Money Episode,1020
+5138,213,Ep. 8: The Last Interview,3790
+5139,213,Ep. 9: Rethinking the Morning Routine,6550
+5140,213,Ep. 10: Stories from the Archive,2300
+5141,213,Ep. 11: Building in Public,1970
+5142,213,Ep. 12: Unfiltered,6060
+5143,213,Ep. 13: Beginner's Guide,2200
+5144,213,Ep. 14: Ten Questions with a Founder,4490
+5145,213,Ep. 15: Ten Years Later,1090
+5146,213,Ep. 16: The Money Episode,1770
+5147,213,Ep. 17: Behind the Mixing Desk,2310
+5148,213,Ep. 18: How Podcasts Get Made,7200
+5149,213,Ep. 19: The Science of Focus,1470
+5150,213,Ep. 20: Building in Public,3160
+5151,213,Ep. 21: Building in Public,2390
+5152,213,Ep. 22: How Podcasts Get Made,1490
+5153,213,Ep. 23: Mind Over Marathon,2510
+5154,213,Ep. 24: What Nobody Tells You About Burnout,2780
+5155,213,Ep. 25: Ten Years Later,3100
+5156,213,Ep. 26: The Last Interview,3650
+5157,213,Ep. 27: The Honest Review,2470
+5158,213,Ep. 28: The Honest Review,1830
+5159,213,Ep. 29: Mind Over Marathon,2170
+5160,213,Ep. 30: A Brief History of Money,1930
+5161,213,Ep. 31: Ten Years Later,1570
+5162,213,Ep. 32: When Experts Disagree,1140
+5163,213,Ep. 33: The Truth About Data Privacy,2150
+5164,213,Ep. 34: The Money Episode,1520
+5165,213,Ep. 35: A Deep Dive into Sourdough,2010
+5166,213,Ep. 36: Behind the Mixing Desk,2840
+5167,213,Ep. 37: Ask Me Anything,3340
+5168,213,Ep. 38: Stories from the Archive,1970
+5169,213,Ep. 39: The Honest Review,3050
+5170,213,Ep. 40: The Last Interview,1680
+5171,213,Ep. 41: Ask Me Anything,4110
+5172,213,Ep. 42: Courtroom Confessions,3140
+5173,213,Ep. 43: What Makes a Good Question,3640
+5174,213,Ep. 44: Ask Me Anything,4410
+5175,213,Ep. 45: Ten Years Later,2860
+5176,213,Ep. 46: How We Learn Languages,2850
+5177,213,Ep. 47: Mind Over Marathon,2450
+5178,213,Ep. 48: Stories from the Archive,2830
+5179,213,Ep. 49: Building in Public,2080
+5180,213,Ep. 50: A Conversation About Trust,1170
+5181,213,Ep. 51: Stories from the Archive,1880
+5182,213,Ep. 52: Behind the Mixing Desk,1810
+5183,213,Ep. 53: What Nobody Tells You About Burnout,2150
+5184,213,Ep. 54: Ten Questions with a Founder,2790
+5185,213,Ep. 55: The Overnight Shift,1720
+5186,213,Ep. 56: Off the Record,3510
+5187,213,Ep. 57: Rethinking the Morning Routine,1750
+5188,213,Ep. 58: Roundtable Rewind,3470
+5189,213,Ep. 59: Courtroom Confessions,3850
+5190,213,Ep. 60: A Brief History of Money,7200
+5191,213,Ep. 61: Inside a Failed Launch,3850
+5192,213,Ep. 62: Stories from the Archive,1610
+5193,213,Ep. 63: The Money Episode,2290
+5194,213,Ep. 64: Ask Me Anything,5170
+5195,213,Ep. 65: How We Learn Languages,4660
+5196,213,Ep. 66: How We Learn Languages,1360
+5197,213,Ep. 67: The Science of Focus,2980
+5198,213,Ep. 68: Cold Open: The Missing Tape,1220
+5199,213,Ep. 69: Stories from the Archive,2670
+5200,213,Ep. 70: Ten Questions with a Founder,3600
+5201,213,Ep. 71: Building in Public,3000
+5202,213,Ep. 72: A Conversation About Trust,1540
+5203,213,Ep. 73: Beginner's Guide,2280
+5204,213,Ep. 74: Unfiltered,970
+5205,213,Ep. 75: The Case Reopened,3340
+5206,213,Ep. 76: A Deep Dive into Sourdough,3550
+5207,213,Ep. 77: Behind the Mixing Desk,3950
+5208,213,Ep. 78: What Makes a Good Question,3130
+5209,213,Ep. 79: The Truth About Data Privacy,1780
+5210,213,Ep. 80: How We Learn Languages,2530
+5211,213,Ep. 81: Why Sleep Beats Hustle,1940
+5212,213,Ep. 82: The Algorithm Made Me Do It,5830
+5213,213,Ep. 83: The Quiet Rise of Local News,1200
+5214,213,Ep. 84: The Quiet Rise of Local News,1530
+5215,213,Ep. 85: Off the Record,3610
+5216,213,Ep. 86: The Truth About Data Privacy,2840
+5217,213,Ep. 87: Courtroom Confessions,1560
+5218,213,Ep. 88: Cold Open: The Missing Tape,3640
+5219,213,Ep. 89: The Last Interview,5320
+5220,213,Ep. 90: What Nobody Tells You About Burnout,1600
+5221,213,Ep. 91: What Nobody Tells You About Burnout,2790
+5222,213,Ep. 92: Behind the Mixing Desk,2510
+5223,213,Ep. 93: Ten Years Later,4630
+5224,213,Ep. 94: Roundtable Rewind,2350
+5225,213,Ep. 95: A Brief History of Money,3170
+5226,213,Ep. 96: How Podcasts Get Made,1690
+5227,213,Ep. 97: How Podcasts Get Made,1660
+5228,213,Ep. 98: A Conversation About Trust,4100
+5229,213,Ep. 99: The Case for Slow Mornings,4730
+5230,213,Ep. 100: When Experts Disagree,2540
+5231,213,Ep. 101: Behind the Mixing Desk,2080
+5232,213,Ep. 102: The Money Episode,3300
+5233,213,Ep. 103: The Overnight Shift,1540
+5234,213,Ep. 104: How We Learn Languages,2990
+5235,213,Ep. 105: Inside a Failed Launch,2210
+5236,213,Ep. 106: A Brief History of Money,3880
+5237,213,Ep. 107: The Case for Slow Mornings,3370
+5238,214,Ep. 1: The Money Episode,1000
+5239,214,"Ep. 2: Small Habits, Big Changes",2680
+5240,214,Ep. 3: Beginner's Guide,1200
+5241,214,Ep. 4: Stories from the Archive,1780
+5242,214,Ep. 5: When Experts Disagree,2420
+5243,214,Ep. 6: Chasing the Final Whistle,4990
+5244,214,Ep. 7: The Money Episode,1660
+5246,214,Ep. 9: Mind Over Marathon,2850
+5247,214,Ep. 10: When Experts Disagree,2870
+5248,214,Ep. 11: Cold Open: The Missing Tape,5120
+5249,215,Ep. 1: How Podcasts Get Made,3940
+5250,215,Ep. 2: Why Sleep Beats Hustle,3430
+5251,215,Ep. 3: Building in Public,3580
+5252,215,Ep. 4: Inside a Failed Launch,3990
+5253,215,Ep. 5: Letters from Listeners,2610
+5254,215,Ep. 6: A Brief History of Money,2530
+5255,215,Ep. 7: Behind the Mixing Desk,960
+5256,215,Ep. 8: How Podcasts Get Made,1770
+5257,215,Ep. 9: Roundtable Rewind,1400
+5258,215,Ep. 10: How We Learn Languages,3010
+5259,216,Ep. 1: Year in Review,2360
+5260,216,Ep. 2: How We Learn Languages,2740
+5261,216,Ep. 3: Stories from the Archive,3740
+5262,216,Ep. 4: Unfiltered,2190
+5263,216,Ep. 5: Rethinking the Morning Routine,2390
+5264,216,Ep. 6: Behind the Mixing Desk,1000
+5265,216,Ep. 7: The Truth About Data Privacy,2330
+5266,217,Ep. 1: Year in Review,2250
+5267,217,Ep. 2: How Podcasts Get Made,1910
+5268,217,Ep. 3: A Deep Dive into Sourdough,5700
+5269,217,Ep. 4: Year in Review,2070
+5270,217,Ep. 5: Stories from the Archive,5880
+5271,217,Ep. 6: Letters from Listeners,1870
+5272,217,Ep. 7: The Honest Review,2400
+5273,217,Ep. 8: Lessons from the Road,5350
+5274,218,Ep. 1: Lessons from the Road,2750
+5275,218,Ep. 2: Beginner's Guide,2330
+5276,218,Ep. 3: The Quiet Rise of Local News,2480
+5277,218,Ep. 4: Letters from Listeners,3590
+5278,218,Ep. 5: How Podcasts Get Made,2080
+5279,218,Ep. 6: The Honest Review,2140
+5280,219,Ep. 1: Roundtable Rewind,4160
+5281,219,Ep. 2: Stories from the Archive,1770
+5282,219,Ep. 3: Mind Over Marathon,2840
+5283,219,Ep. 4: Behind the Mixing Desk,4770
+5284,219,Ep. 5: Why Sleep Beats Hustle,1360
+5285,219,Ep. 6: The Overnight Shift,2130
+5286,219,Ep. 7: Cold Open: The Missing Tape,2120
+5287,219,Ep. 8: How Podcasts Get Made,4940
+5288,220,Ep. 1: When Experts Disagree,1150
+5289,220,Ep. 2: Inside a Failed Launch,1650
+5290,220,Ep. 3: Building in Public,3170
+5291,220,Ep. 4: A Brief History of Money,2920
+5292,220,Ep. 5: Cold Open: The Missing Tape,3120
+5293,220,Ep. 6: The Money Episode,4070
+5294,220,Ep. 7: The Last Interview,4090
+5295,221,Ep. 1: Beginner's Guide,2080
+5296,221,Ep. 2: The Last Interview,1320
+5297,221,Ep. 3: Letters from Listeners,2400
+5298,221,Ep. 4: Building in Public,4030
+5299,221,Ep. 5: The Money Episode,1170
+5300,221,Ep. 6: The Case for Slow Mornings,1470
+5301,221,Ep. 7: The Case for Slow Mornings,3010
+5302,221,Ep. 8: Courtroom Confessions,4280
+5303,221,Ep. 9: Courtroom Confessions,1880
+5304,221,Ep. 10: Building in Public,4420
+5305,221,Ep. 11: Ten Years Later,1140
+5306,222,Ep. 1: Stories from the Archive,3690
+5307,222,Ep. 2: The Science of Focus,2130
+5308,222,Ep. 3: Inside a Failed Launch,3660
+5309,222,"Ep. 4: Small Habits, Big Changes",1390
+5310,222,Ep. 5: Stories from the Archive,2350
+5311,222,Ep. 6: The Algorithm Made Me Do It,3310
+5312,222,Ep. 7: The Last Interview,1760
+5313,222,Ep. 8: The Truth About Data Privacy,2500
+5314,223,Ep. 1: A Conversation About Trust,6710
+5315,223,Ep. 2: The Truth About Data Privacy,1210
+5316,223,Ep. 3: The Quiet Rise of Local News,1470
+5317,223,Ep. 4: The Case Reopened,3790
+5318,223,Ep. 5: Stories from the Archive,1770
+5319,223,Ep. 6: The Algorithm Made Me Do It,1840
+5320,223,Ep. 7: Off the Record,2770
+5321,223,Ep. 8: What Makes a Good Question,2980
+5322,223,Ep. 9: Chasing the Final Whistle,1310
+5323,223,Ep. 10: The Case for Slow Mornings,3330
+5324,223,Ep. 11: A Brief History of Money,4040
+5325,223,"Ep. 12: Small Habits, Big Changes",1740
+5326,223,Ep. 13: The Honest Review,2360
+5327,224,Ep. 1: Mind Over Marathon,4300
+5328,224,Ep. 2: Rethinking the Morning Routine,2190
+5329,224,Ep. 3: The Money Episode,1620
+5330,224,Ep. 4: Ask Me Anything,1510
+5331,224,Ep. 5: Inside a Failed Launch,1730
+5332,224,Ep. 6: Building in Public,1040
+5333,224,Ep. 7: A Deep Dive into Sourdough,4250
+5335,224,Ep. 9: The Algorithm Made Me Do It,3080
+5336,225,Ep. 1: The Case for Slow Mornings,1480
+5337,225,Ep. 2: What Makes a Good Question,2250
+5338,225,Ep. 3: Year in Review,2980
+5339,225,Ep. 4: Chasing the Final Whistle,3450
+5340,225,Ep. 5: Letters from Listeners,2830
+5341,225,Ep. 6: Building in Public,3630
+5342,225,Ep. 7: Off the Record,1930
+5343,225,Ep. 8: When Experts Disagree,2970
+5344,225,Ep. 9: The Algorithm Made Me Do It,2700
+5345,225,Ep. 10: The Algorithm Made Me Do It,1480
+5346,225,Ep. 11: When Experts Disagree,3190
+5347,225,Ep. 12: Letters from Listeners,3570
+5348,226,Ep. 1: Ask Me Anything,3240
+5349,226,Ep. 2: When Experts Disagree,1880
+5350,226,Ep. 3: How Podcasts Get Made,4540
+5351,226,Ep. 4: Ten Questions with a Founder,3450
+5352,227,Ep. 1: Beginner's Guide,5660
+5353,227,Ep. 2: How Podcasts Get Made,1740
+5354,227,Ep. 3: When Experts Disagree,1730
+5355,227,Ep. 4: The Quiet Rise of Local News,2140
+5356,227,Ep. 5: The Case Reopened,2180
+5357,227,Ep. 6: The Last Interview,1870
+5358,227,Ep. 7: The Money Episode,2810
+5359,228,Ep. 1: How Podcasts Get Made,1830
+5360,228,Ep. 2: Lessons from the Road,3320
+5361,228,Ep. 3: The Science of Focus,1690
+5362,228,Ep. 4: A Deep Dive into Sourdough,880
+5363,229,Ep. 1: A Deep Dive into Sourdough,1460
+5364,229,Ep. 2: Stories from the Archive,2480
+5365,229,Ep. 3: The Overnight Shift,1560
+5366,229,Ep. 4: What Nobody Tells You About Burnout,1380
+5367,229,Ep. 5: Why Sleep Beats Hustle,2590
+5368,229,Ep. 6: Roundtable Rewind,2870
+5369,229,Ep. 7: The Truth About Data Privacy,2410
+5370,230,Ep. 1: The Case Reopened,4310
+5371,230,Ep. 2: Listener Mailbag,1190
+5372,230,Ep. 3: Ten Questions with a Founder,1990
+5373,230,Ep. 4: Unfiltered,2000
+5374,230,Ep. 5: Off the Record,4550
+5375,230,Ep. 6: Cold Open: The Missing Tape,3450
+5376,230,Ep. 7: Behind the Mixing Desk,3250
+5377,230,Ep. 8: Ask Me Anything,3200
+5378,230,Ep. 9: Year in Review,3510
+5379,230,Ep. 10: Roundtable Rewind,2230
+5380,230,Ep. 11: The Money Episode,2940
+5381,230,Ep. 12: Building in Public,2640
+5382,230,Ep. 13: Mind Over Marathon,2350
+5383,230,Ep. 14: Unfiltered,1730
+5384,230,Ep. 15: What Makes a Good Question,2350
+5385,230,Ep. 16: Behind the Mixing Desk,2580
+5386,230,Ep. 17: Stories from the Archive,1420
+5387,230,Ep. 18: Courtroom Confessions,1600
+5388,230,Ep. 19: The Honest Review,3090
+5389,230,"Ep. 20: Small Habits, Big Changes",1390
+5390,230,Ep. 21: Chasing the Final Whistle,2830
+5391,231,Ep. 1: Unfiltered,3140
+5392,231,Ep. 2: Courtroom Confessions,2330
+5393,231,Ep. 3: Beginner's Guide,5080
+5394,231,Ep. 4: The Honest Review,3740
+5395,231,Ep. 5: The Money Episode,2790
+5396,231,Ep. 6: Courtroom Confessions,3310
+5397,232,Ep. 1: Ten Years Later,2230
+5398,232,Ep. 2: Inside a Failed Launch,1800
+5399,232,Ep. 3: Why Sleep Beats Hustle,2220
+5400,232,Ep. 4: Off the Record,2680
+5401,232,"Ep. 5: Small Habits, Big Changes",2990
+5402,232,Ep. 6: Mind Over Marathon,1310
+5403,233,Ep. 1: Cold Open: The Missing Tape,4980
+5404,233,Ep. 2: Why Sleep Beats Hustle,2930
+5405,233,Ep. 3: Courtroom Confessions,1320
+5406,233,Ep. 4: Inside a Failed Launch,3010
+5407,233,Ep. 5: Beginner's Guide,4380
+5408,234,Ep. 1: Inside a Failed Launch,2260
+5409,234,Ep. 2: Ten Questions with a Founder,2620
+5410,234,Ep. 3: A Deep Dive into Sourdough,2050
+5411,234,Ep. 4: Roundtable Rewind,1180
+5412,234,Ep. 5: Inside a Failed Launch,3980
+5413,234,Ep. 6: Off the Record,2310
+5414,235,Ep. 1: The Algorithm Made Me Do It,1930
+5415,235,Ep. 2: How Podcasts Get Made,1640
+5416,235,Ep. 3: Why Sleep Beats Hustle,2850
+5417,235,Ep. 4: How We Learn Languages,2990
+5418,235,Ep. 5: Unfiltered,1490
+5419,235,Ep. 6: The Money Episode,1870
+5420,235,Ep. 7: Ten Years Later,1860
+5421,235,Ep. 8: Stories from the Archive,3410
+5422,235,Ep. 9: Off the Record,1530
+5423,235,Ep. 10: Ten Years Later,2470
+5424,235,Ep. 11: Stories from the Archive,3650
+5425,235,Ep. 12: Lessons from the Road,2860
+5426,235,Ep. 13: Building in Public,2770
+5427,235,Ep. 14: A Brief History of Money,2200
+5428,235,Ep. 15: What Makes a Good Question,2730
+5429,235,Ep. 16: The Overnight Shift,2060
+5430,235,Ep. 17: The Science of Focus,4390
+5431,235,Ep. 18: Inside a Failed Launch,3190
+5432,235,Ep. 19: Year in Review,2300
+5433,235,Ep. 20: What Nobody Tells You About Burnout,1360
+5434,235,Ep. 21: How Podcasts Get Made,2510
+5435,235,Ep. 22: Behind the Mixing Desk,2660
+5436,235,Ep. 23: What Makes a Good Question,3630
+5437,235,Ep. 24: A Conversation About Trust,1750
+5438,235,Ep. 25: The Science of Focus,4610
+5439,235,"Ep. 26: Small Habits, Big Changes",3390
+5440,235,Ep. 27: What Nobody Tells You About Burnout,2280
+5441,235,Ep. 28: The Last Interview,2290
+5442,235,Ep. 29: Ten Years Later,2960
+5443,235,Ep. 30: How We Learn Languages,7200
+5444,235,Ep. 31: A Brief History of Money,3230
+5445,235,Ep. 32: The Case for Slow Mornings,1120
+5446,235,Ep. 33: Inside a Failed Launch,4170
+5447,235,Ep. 34: The Last Interview,2870
+5448,235,Ep. 35: The Money Episode,3720
+5449,235,Ep. 36: What Makes a Good Question,1070
+5450,235,Ep. 37: A Deep Dive into Sourdough,5680
+5451,235,Ep. 38: How Podcasts Get Made,970
+5452,235,Ep. 39: Behind the Mixing Desk,680
+5453,235,Ep. 40: The Quiet Rise of Local News,3660
+5454,235,Ep. 41: Off the Record,830
+5455,235,Ep. 42: Lessons from the Road,2930
+5456,235,Ep. 43: How We Learn Languages,2820
+5457,235,Ep. 44: Stories from the Archive,3120
+5458,235,Ep. 45: Mind Over Marathon,1030
+5459,235,Ep. 46: Rethinking the Morning Routine,3270
+5460,236,Ep. 1: Unfiltered,3980
+5461,236,Ep. 2: A Brief History of Money,980
+5462,236,Ep. 3: The Honest Review,1640
+5463,236,Ep. 4: Listener Mailbag,1170
+5464,236,Ep. 5: Off the Record,2860
+5465,236,Ep. 6: Unfiltered,1260
+5466,237,Ep. 1: Letters from Listeners,3140
+5467,237,Ep. 2: The Last Interview,1870
+5468,237,Ep. 3: A Brief History of Money,990
+5469,237,Ep. 4: Why Sleep Beats Hustle,2060
+5470,237,Ep. 5: How Podcasts Get Made,2580
+5471,238,Ep. 1: Chasing the Final Whistle,2840
+5472,238,Ep. 2: Stories from the Archive,2130
+5473,238,Ep. 3: Roundtable Rewind,2720
+5474,238,Ep. 4: The Case Reopened,2290
+5475,239,Ep. 1: The Case Reopened,2760
+5476,239,Ep. 2: Chasing the Final Whistle,1790
+5477,239,Ep. 3: Ten Years Later,3030
+5478,239,Ep. 4: Beginner's Guide,2850
+5479,239,Ep. 5: Listener Mailbag,2430
+5480,239,Ep. 6: Chasing the Final Whistle,2070
+5481,239,Ep. 7: Chasing the Final Whistle,1900
+5482,239,Ep. 8: Ask Me Anything,2850
+5483,240,"Ep. 1: Small Habits, Big Changes",2660
+5484,240,Ep. 2: Lessons from the Road,1880
+5485,240,Ep. 3: Lessons from the Road,5630
+5486,240,Ep. 4: A Deep Dive into Sourdough,1610
+5487,240,Ep. 5: The Overnight Shift,1530
+5488,241,Ep. 1: Ask Me Anything,4780
+5489,241,Ep. 2: The Overnight Shift,4440
+5490,241,Ep. 3: The Quiet Rise of Local News,1600
+5491,242,Ep. 1: The Last Interview,5420
+5492,242,Ep. 2: Mind Over Marathon,2120
+5493,242,Ep. 3: Off the Record,4580
+5494,242,Ep. 4: Building in Public,6460
+5495,242,Ep. 5: The Case Reopened,2680
+5496,242,Ep. 6: Mind Over Marathon,1820
+5497,242,Ep. 7: Off the Record,1040
+5498,242,Ep. 8: Chasing the Final Whistle,4010
+5499,242,Ep. 9: The Truth About Data Privacy,3140
+5500,242,Ep. 10: Rethinking the Morning Routine,1530
+5501,242,Ep. 11: How Podcasts Get Made,2650
+5502,243,Ep. 1: The Algorithm Made Me Do It,2910
+5503,243,Ep. 2: Ask Me Anything,2580
+5504,243,Ep. 3: A Conversation About Trust,3540
+5505,243,Ep. 4: The Science of Focus,600
+5506,243,Ep. 5: Roundtable Rewind,7200
+5507,243,Ep. 6: Why Sleep Beats Hustle,1210
+5508,243,Ep. 7: The Case for Slow Mornings,2390
+5509,243,Ep. 8: The Case Reopened,1940
+5510,243,Ep. 9: Listener Mailbag,2960
+5511,243,Ep. 10: When Experts Disagree,2570
+5512,243,Ep. 11: The Algorithm Made Me Do It,2410
+5513,243,Ep. 12: The Algorithm Made Me Do It,7200
+5514,243,Ep. 13: What Nobody Tells You About Burnout,2620
+5515,243,Ep. 14: Unfiltered,1110
+5516,244,Ep. 1: Stories from the Archive,4020
+5517,244,Ep. 2: Letters from Listeners,1310
+5518,244,Ep. 3: Ask Me Anything,2430
+5519,244,Ep. 4: The Case Reopened,4440
+5520,244,Ep. 5: How Podcasts Get Made,2060
+5521,244,Ep. 6: Letters from Listeners,1030
+5522,245,Ep. 1: The Quiet Rise of Local News,3230
+5523,245,Ep. 2: Mind Over Marathon,1070
+5524,245,Ep. 3: The Case Reopened,3380
+5525,245,Ep. 4: Unfiltered,3990
+5526,245,Ep. 5: Building in Public,3220
+5527,246,Ep. 1: The Overnight Shift,3030
+5528,246,Ep. 2: Roundtable Rewind,1050
+5529,246,Ep. 3: Rethinking the Morning Routine,1220
+5530,246,Ep. 4: What Nobody Tells You About Burnout,2260
+5531,246,Ep. 5: The Money Episode,2850
+5532,246,Ep. 6: Beginner's Guide,3960
+5533,246,Ep. 7: Beginner's Guide,4020
+5534,246,Ep. 8: Courtroom Confessions,2670
+5535,246,Ep. 9: Mind Over Marathon,1630
+5536,246,Ep. 10: What Nobody Tells You About Burnout,2770
+5537,246,Ep. 11: A Brief History of Money,600
+5538,246,Ep. 12: Beginner's Guide,3090
+5539,246,Ep. 13: How We Learn Languages,1830
+5540,246,Ep. 14: Beginner's Guide,2050
+5541,246,Ep. 15: Roundtable Rewind,2540
+5542,246,Ep. 16: Roundtable Rewind,5040
+5543,246,Ep. 17: The Algorithm Made Me Do It,2280
+5544,246,Ep. 18: How Podcasts Get Made,4120
+5545,246,Ep. 19: Ten Years Later,3120
+5546,246,Ep. 20: A Brief History of Money,3950
+5547,246,Ep. 21: The Algorithm Made Me Do It,7200
+5548,246,Ep. 22: Mind Over Marathon,2520
+5549,246,Ep. 23: The Algorithm Made Me Do It,2590
+5550,246,Ep. 24: Courtroom Confessions,1830
+5551,246,Ep. 25: Roundtable Rewind,2110
+5552,246,Ep. 26: The Honest Review,1400
+5553,246,Ep. 27: Ask Me Anything,1900
+5554,246,Ep. 28: The Case for Slow Mornings,5320
+5555,246,Ep. 29: Lessons from the Road,3050
+5556,246,Ep. 30: The Algorithm Made Me Do It,1720
+5557,246,Ep. 31: The Money Episode,4450
+5558,246,Ep. 32: Listener Mailbag,2430
+5559,246,Ep. 33: Why Sleep Beats Hustle,1960
+5560,246,Ep. 34: Unfiltered,1530
+5561,246,Ep. 35: Courtroom Confessions,2860
+5562,246,"Ep. 36: Small Habits, Big Changes",2140
+5563,246,Ep. 37: The Case for Slow Mornings,2630
+5564,246,"Ep. 38: Small Habits, Big Changes",2880
+5565,246,Ep. 39: The Science of Focus,1940
+5566,246,Ep. 40: Beginner's Guide,3290
+5567,246,Ep. 41: Roundtable Rewind,3960
+5568,246,Ep. 42: A Brief History of Money,2020
+5569,247,Ep. 1: Letters from Listeners,1550
+5570,247,Ep. 2: The Truth About Data Privacy,1860
+5571,247,Ep. 3: Mind Over Marathon,1520
+5572,247,Ep. 4: Behind the Mixing Desk,2960
+5573,247,"Ep. 5: Small Habits, Big Changes",3100
+5574,247,Ep. 6: Letters from Listeners,3390
+5575,247,Ep. 7: Mind Over Marathon,1990
+5576,247,Ep. 8: When Experts Disagree,2120
+5577,247,Ep. 9: Ten Questions with a Founder,2920
+5578,247,Ep. 10: Ten Questions with a Founder,2020
+5579,247,Ep. 11: The Honest Review,1310
+5580,247,Ep. 12: The Case for Slow Mornings,2180
+5581,248,Ep. 1: The Quiet Rise of Local News,1020
+5582,248,Ep. 2: Lessons from the Road,3700
+5583,248,Ep. 3: Inside a Failed Launch,7200
+5584,248,Ep. 4: Ten Years Later,1880
+5585,248,Ep. 5: The Case Reopened,1450
+5586,248,Ep. 6: Roundtable Rewind,2620
+5587,248,Ep. 7: The Money Episode,1660
+5588,248,Ep. 8: Mind Over Marathon,980
+5589,248,Ep. 9: What Makes a Good Question,3640
+5590,248,Ep. 10: How We Learn Languages,2360
+5591,248,Ep. 11: Beginner's Guide,1260
+5592,249,Ep. 1: The Quiet Rise of Local News,2110
+5593,249,Ep. 2: A Brief History of Money,2380
+5594,249,Ep. 3: Mind Over Marathon,4580
+5595,249,Ep. 4: The Case Reopened,3330
+5596,249,Ep. 5: Stories from the Archive,4600
+5597,249,Ep. 6: A Deep Dive into Sourdough,3100
+5598,249,Ep. 7: Rethinking the Morning Routine,3770
+5599,249,Ep. 8: How Podcasts Get Made,3880
+5600,249,Ep. 9: Why Sleep Beats Hustle,1240
+5601,249,Ep. 10: Letters from Listeners,1640
+5602,249,Ep. 11: Year in Review,3400
+5603,249,Ep. 12: Ten Years Later,2370
+5604,250,Ep. 1: Courtroom Confessions,4330
+5605,250,Ep. 2: Behind the Mixing Desk,4110
+5606,250,Ep. 3: Listener Mailbag,1500
+5607,250,Ep. 4: Chasing the Final Whistle,2980
+5608,250,Ep. 5: Inside a Failed Launch,1140
+5609,251,Ep. 1: Unfiltered,2100
+5610,251,Ep. 2: The Honest Review,2950
+5611,251,Ep. 3: Rethinking the Morning Routine,5950
+5612,251,Ep. 4: Ten Years Later,7200
+5613,251,Ep. 5: The Quiet Rise of Local News,2590
+5614,251,Ep. 6: How Podcasts Get Made,1340
+5615,251,Ep. 7: Unfiltered,3950
+5616,251,Ep. 8: The Quiet Rise of Local News,1790
+5617,251,Ep. 9: Ask Me Anything,4270
+5618,251,Ep. 10: A Conversation About Trust,3990
+5619,251,Ep. 11: The Money Episode,2030
+5620,251,Ep. 12: A Brief History of Money,2330
+5621,251,Ep. 13: Why Sleep Beats Hustle,3410
+5622,251,Ep. 14: The Honest Review,2830
+5623,251,Ep. 15: The Algorithm Made Me Do It,5830
+5624,251,Ep. 16: Year in Review,2150
+5625,251,Ep. 17: What Nobody Tells You About Burnout,3480
+5626,251,Ep. 18: Letters from Listeners,5890
+5627,251,Ep. 19: Behind the Mixing Desk,4090
+5628,251,Ep. 20: Off the Record,2170
+5629,251,Ep. 21: The Money Episode,3110
+5630,251,Ep. 22: How We Learn Languages,2910
+5631,251,Ep. 23: Roundtable Rewind,2940
+5632,251,Ep. 24: The Case for Slow Mornings,2070
+5633,251,Ep. 25: Beginner's Guide,2230
+5634,252,Ep. 1: Rethinking the Morning Routine,5190
+5635,252,Ep. 2: When Experts Disagree,2150
+5636,252,Ep. 3: Chasing the Final Whistle,1620
+5637,252,Ep. 4: Inside a Failed Launch,3310
+5638,252,Ep. 5: Beginner's Guide,4980
+5639,252,Ep. 6: Behind the Mixing Desk,2620
+5640,253,Ep. 1: What Nobody Tells You About Burnout,2230
+5641,253,"Ep. 2: Small Habits, Big Changes",3040
+5642,253,Ep. 3: Listener Mailbag,2460
+5643,253,Ep. 4: Off the Record,2550
+5644,253,Ep. 5: A Deep Dive into Sourdough,2100
+5645,253,Ep. 6: Beginner's Guide,2150
+5646,253,Ep. 7: The Last Interview,7200
+5647,253,Ep. 8: Roundtable Rewind,1390
+5648,254,"Ep. 1: Small Habits, Big Changes",1560
+5649,254,Ep. 2: The Last Interview,2290
+5650,254,Ep. 3: Year in Review,3130
+5651,254,Ep. 4: What Nobody Tells You About Burnout,2590
+5652,254,Ep. 5: Cold Open: The Missing Tape,1750
+5653,254,Ep. 6: Ask Me Anything,2150
+5654,254,Ep. 7: How Podcasts Get Made,1170
+5655,254,Ep. 8: Why Sleep Beats Hustle,1420
+5656,254,Ep. 9: The Honest Review,3380
+5657,254,Ep. 10: Why Sleep Beats Hustle,2680
+5658,254,Ep. 11: The Algorithm Made Me Do It,1040
+5659,255,Ep. 1: What Makes a Good Question,1230
+5660,255,Ep. 2: Listener Mailbag,680
+5661,255,Ep. 3: The Honest Review,4160
+5662,255,Ep. 4: The Last Interview,3500
+5663,255,Ep. 5: Inside a Failed Launch,1600
+5664,255,Ep. 6: Why Sleep Beats Hustle,7200
+5665,256,Ep. 1: Cold Open: The Missing Tape,860
+5666,256,Ep. 2: The Science of Focus,1060
+5667,256,Ep. 3: The Case for Slow Mornings,2900
+5668,256,Ep. 4: How Podcasts Get Made,2540
+5669,257,Ep. 1: The Money Episode,1590
+5670,257,Ep. 2: Cold Open: The Missing Tape,1250
+5671,257,Ep. 3: Ask Me Anything,4190
+5672,257,Ep. 4: When Experts Disagree,1270
+5673,257,Ep. 5: The Case for Slow Mornings,4910
+5674,257,Ep. 6: A Brief History of Money,5660
+5675,257,Ep. 7: The Case Reopened,4150
+5676,257,Ep. 8: Ten Questions with a Founder,2300
+5677,257,Ep. 9: How We Learn Languages,2530
+5678,258,Ep. 1: The Science of Focus,2920
+5679,258,Ep. 2: Letters from Listeners,2590
+5680,258,Ep. 3: Rethinking the Morning Routine,2340
+5681,258,Ep. 4: Letters from Listeners,4310
+5682,259,Ep. 1: The Case for Slow Mornings,2000
+5683,259,Ep. 2: A Brief History of Money,1860
+5684,259,Ep. 3: What Makes a Good Question,1270
+5685,259,"Ep. 4: Small Habits, Big Changes",1710
+5686,260,Ep. 1: Lessons from the Road,2180
+5687,260,Ep. 2: What Nobody Tells You About Burnout,3290
+5688,260,Ep. 3: Why Sleep Beats Hustle,3090
+5689,260,Ep. 4: Lessons from the Road,2230
+5690,260,Ep. 5: The Money Episode,2600
+5691,260,Ep. 6: Beginner's Guide,1920
+5692,260,"Ep. 7: Small Habits, Big Changes",3630
+5693,260,Ep. 8: The Honest Review,2670
+5694,261,Ep. 1: Cold Open: The Missing Tape,1550
+5695,261,Ep. 2: Ten Years Later,1230
+5696,261,Ep. 3: The Quiet Rise of Local News,4960
+5697,261,Ep. 4: The Truth About Data Privacy,2620
+5698,261,Ep. 5: The Case Reopened,2650
+5699,261,Ep. 6: The Money Episode,2340
+5700,261,Ep. 7: The Last Interview,3150
+5701,261,Ep. 8: Ten Years Later,620
+5702,261,Ep. 9: Listener Mailbag,1520
+5703,261,Ep. 10: A Conversation About Trust,1260
+5704,261,Ep. 11: Building in Public,2880
+5705,261,Ep. 12: Mind Over Marathon,1140
+5706,261,Ep. 13: Letters from Listeners,3380
+5707,262,Ep. 1: Lessons from the Road,2450
+5708,262,Ep. 2: A Conversation About Trust,1540
+5709,262,Ep. 3: Year in Review,3800
+5710,262,Ep. 4: The Last Interview,3870
+5711,262,Ep. 5: Beginner's Guide,2220
+5712,262,Ep. 6: Stories from the Archive,1110
+5713,262,Ep. 7: The Case for Slow Mornings,2240
+5714,263,Ep. 1: What Makes a Good Question,1310
+5715,263,Ep. 2: The Algorithm Made Me Do It,3000
+5716,263,Ep. 3: Rethinking the Morning Routine,1790
+5717,263,"Ep. 4: Small Habits, Big Changes",3520
+5718,263,Ep. 5: Unfiltered,2800
+5719,263,Ep. 6: The Science of Focus,4970
+5720,264,Ep. 1: Behind the Mixing Desk,2860
+5721,264,Ep. 2: The Science of Focus,2090
+5722,264,Ep. 3: Mind Over Marathon,2090
+5723,264,Ep. 4: What Makes a Good Question,3060
+5724,264,Ep. 5: Cold Open: The Missing Tape,3370
+5725,265,Ep. 1: A Brief History of Money,6260
+5726,265,Ep. 2: The Truth About Data Privacy,1310
+5727,265,Ep. 3: What Nobody Tells You About Burnout,1310
+5728,265,Ep. 4: Beginner's Guide,2330
+5729,266,Ep. 1: Mind Over Marathon,3560
+5730,266,Ep. 2: The Overnight Shift,3480
+5731,266,Ep. 3: Letters from Listeners,2230
+5732,266,Ep. 4: Roundtable Rewind,2000
+5733,266,Ep. 5: The Science of Focus,1400
+5734,267,Ep. 1: Unfiltered,2290
+5735,267,Ep. 2: Building in Public,3200
+5736,267,Ep. 3: A Brief History of Money,1490
+5737,267,Ep. 4: Ten Questions with a Founder,2160
+5738,267,Ep. 5: Building in Public,1890
+5739,268,Ep. 1: Chasing the Final Whistle,1620
+5740,268,Ep. 2: What Nobody Tells You About Burnout,3000
+5741,268,Ep. 3: Building in Public,5020
+5742,268,Ep. 4: The Quiet Rise of Local News,3200
+5743,268,Ep. 5: Rethinking the Morning Routine,3310
+5744,268,Ep. 6: Cold Open: The Missing Tape,1550
+5745,268,Ep. 7: Year in Review,1470
+5746,268,Ep. 8: How We Learn Languages,3430
+5747,268,Ep. 9: The Algorithm Made Me Do It,2730
+5748,268,Ep. 10: Chasing the Final Whistle,740
+5749,268,Ep. 11: The Quiet Rise of Local News,6050
+5750,269,Ep. 1: Lessons from the Road,6040
+5751,269,Ep. 2: Letters from Listeners,1250
+5752,269,Ep. 3: Year in Review,890
+5753,269,Ep. 4: Listener Mailbag,2820
+5754,270,"Ep. 1: Small Habits, Big Changes",1480
+5755,270,Ep. 2: The Case Reopened,1290
+5756,270,Ep. 3: A Deep Dive into Sourdough,3300
+5757,270,Ep. 4: The Overnight Shift,5420
+5758,270,Ep. 5: The Algorithm Made Me Do It,2640
+5759,270,Ep. 6: When Experts Disagree,1340
+5760,270,Ep. 7: What Nobody Tells You About Burnout,1900
+5761,270,Ep. 8: Chasing the Final Whistle,2950
+5762,271,Ep. 1: Ten Questions with a Founder,3740
+5763,271,Ep. 2: Behind the Mixing Desk,1640
+5764,271,Ep. 3: The Case Reopened,2350
+5765,271,Ep. 4: Cold Open: The Missing Tape,2070
+5766,271,Ep. 5: How We Learn Languages,1860
+5767,271,Ep. 6: Building in Public,5250
+5768,271,Ep. 7: Year in Review,2590
+5769,272,Ep. 1: Beginner's Guide,2130
+5770,272,Ep. 2: Why Sleep Beats Hustle,4310
+5771,272,Ep. 3: Ten Questions with a Founder,1730
+5772,272,Ep. 4: Off the Record,2170
+5773,272,Ep. 5: Letters from Listeners,2560
+5774,272,Ep. 6: Ask Me Anything,2920
+5775,272,Ep. 7: Cold Open: The Missing Tape,4610
+5776,272,Ep. 8: Inside a Failed Launch,1440
+5777,273,Ep. 1: The Quiet Rise of Local News,1930
+5778,273,Ep. 2: What Nobody Tells You About Burnout,5890
+5779,273,Ep. 3: The Case Reopened,3760
+5780,273,Ep. 4: Courtroom Confessions,2130
+5781,273,Ep. 5: Rethinking the Morning Routine,2100
+5782,274,Ep. 1: The Money Episode,3410
+5783,274,Ep. 2: Cold Open: The Missing Tape,2990
+5784,274,Ep. 3: The Money Episode,2880
+5785,274,Ep. 4: What Makes a Good Question,2180
+5786,274,Ep. 5: The Truth About Data Privacy,2590
+5787,275,Ep. 1: Unfiltered,3580
+5788,275,Ep. 2: Beginner's Guide,3340
+5789,275,Ep. 3: How We Learn Languages,2370
+5790,275,Ep. 4: The Science of Focus,930
+5791,275,Ep. 5: Chasing the Final Whistle,2250
+5792,275,Ep. 6: Ask Me Anything,5090
+5794,276,Ep. 1: Unfiltered,2350
+5795,276,Ep. 2: Lessons from the Road,3680
+5796,276,Ep. 3: Listener Mailbag,1900
+5797,276,Ep. 4: When Experts Disagree,1760
+5798,276,Ep. 5: The Science of Focus,4280
+5799,276,Ep. 6: The Last Interview,1790
+5800,276,Ep. 7: Ask Me Anything,1410
+5801,276,Ep. 8: When Experts Disagree,2180
+5802,277,Ep. 1: Beginner's Guide,6150
+5803,277,Ep. 2: The Honest Review,1130
+5804,277,Ep. 3: The Quiet Rise of Local News,1500
+5805,277,Ep. 4: Off the Record,3740
+5806,277,Ep. 5: The Quiet Rise of Local News,1800
+5807,277,Ep. 6: Inside a Failed Launch,2470
+5808,278,Ep. 1: Mind Over Marathon,4960
+5809,278,Ep. 2: How Podcasts Get Made,3060
+5810,278,Ep. 3: The Case Reopened,720
+5811,278,Ep. 4: The Money Episode,2320
+5812,278,Ep. 5: The Honest Review,4350
+5813,279,Ep. 1: Behind the Mixing Desk,1040
+5814,279,Ep. 2: Cold Open: The Missing Tape,1390
+5815,279,Ep. 3: The Truth About Data Privacy,5180
+5816,279,Ep. 4: A Deep Dive into Sourdough,1690
+5817,279,Ep. 5: Letters from Listeners,2430
+5818,280,Ep. 1: Letters from Listeners,1470
+5819,280,Ep. 2: The Truth About Data Privacy,2430
+5820,280,Ep. 3: When Experts Disagree,1000
+5821,280,Ep. 4: Courtroom Confessions,2020
+5822,280,Ep. 5: Ask Me Anything,1240
+5823,280,Ep. 6: Ten Questions with a Founder,2660
+5824,280,Ep. 7: Off the Record,5190
+5825,280,Ep. 8: Off the Record,2160
+5826,280,Ep. 9: How Podcasts Get Made,3520
+5827,281,Ep. 1: Chasing the Final Whistle,1320
+5828,281,Ep. 2: The Overnight Shift,3040
+5829,281,Ep. 3: The Case Reopened,2170
+5830,281,Ep. 4: Year in Review,2250
+5831,281,Ep. 5: Roundtable Rewind,3510
+5832,281,Ep. 6: The Truth About Data Privacy,1710
+5833,282,Ep. 1: Beginner's Guide,2550
+5834,282,Ep. 2: Letters from Listeners,1650
+5835,282,Ep. 3: Year in Review,2560
+5836,282,Ep. 4: Chasing the Final Whistle,2330
+5837,282,Ep. 5: Year in Review,1150
+5838,282,Ep. 6: Behind the Mixing Desk,1690
+5839,282,Ep. 7: Rethinking the Morning Routine,3800
+5840,282,Ep. 8: The Algorithm Made Me Do It,1810
+5841,282,Ep. 9: Lessons from the Road,4140
+5842,282,Ep. 10: Ask Me Anything,2630
+5843,282,Ep. 11: Behind the Mixing Desk,3380
+5844,282,Ep. 12: Building in Public,2390
+5845,282,Ep. 13: Listener Mailbag,1780
+5846,282,Ep. 14: Letters from Listeners,1750
+5847,282,Ep. 15: Behind the Mixing Desk,4680
+5848,282,Ep. 16: Stories from the Archive,2420
+5849,282,Ep. 17: Cold Open: The Missing Tape,3370
+5850,282,Ep. 18: Off the Record,2090
+5851,282,Ep. 19: Year in Review,2360
+5852,282,Ep. 20: Unfiltered,1780
+5853,282,Ep. 21: Mind Over Marathon,2260
+5854,282,Ep. 22: How Podcasts Get Made,3540
+5855,282,Ep. 23: Rethinking the Morning Routine,2290
+5856,283,Ep. 1: The Case Reopened,2230
+5857,283,Ep. 2: Letters from Listeners,2150
+5858,283,Ep. 3: The Quiet Rise of Local News,1320
+5859,283,Ep. 4: Off the Record,1500
+5860,283,Ep. 5: The Quiet Rise of Local News,4000
+5861,284,Ep. 1: Ten Questions with a Founder,2360
+5862,284,Ep. 2: Chasing the Final Whistle,4160
+5863,284,Ep. 3: How Podcasts Get Made,4820
+5864,284,Ep. 4: The Science of Focus,1630
+5865,284,Ep. 5: A Brief History of Money,1920
+5866,285,Ep. 1: How We Learn Languages,2670
+5867,285,Ep. 2: Mind Over Marathon,2120
+5868,285,Ep. 3: When Experts Disagree,3770
+5869,285,Ep. 4: A Conversation About Trust,1850
+5870,285,Ep. 5: The Quiet Rise of Local News,3640
+5871,285,Ep. 6: Why Sleep Beats Hustle,1420
+5872,285,Ep. 7: Off the Record,1450
+5873,285,Ep. 8: The Case Reopened,1540
+5874,285,Ep. 9: Mind Over Marathon,2970
+5875,285,Ep. 10: The Truth About Data Privacy,2070
+5876,286,Ep. 1: Ten Questions with a Founder,2450
+5877,286,"Ep. 2: Small Habits, Big Changes",1430
+5878,286,Ep. 3: Rethinking the Morning Routine,3990
+5879,286,Ep. 4: A Conversation About Trust,2310
+5880,286,Ep. 5: A Deep Dive into Sourdough,2830
+5881,286,Ep. 6: Courtroom Confessions,960
+5882,287,Ep. 1: Year in Review,7200
+5883,287,Ep. 2: Why Sleep Beats Hustle,2270
+5884,287,Ep. 3: Chasing the Final Whistle,3350
+5885,287,"Ep. 4: Small Habits, Big Changes",5030
+5886,287,Ep. 5: Courtroom Confessions,900
+5887,287,Ep. 6: How Podcasts Get Made,3090
+5888,287,Ep. 7: Beginner's Guide,3170
+5889,288,Ep. 1: The Case for Slow Mornings,1420
+5890,288,Ep. 2: The Quiet Rise of Local News,1340
+5891,288,Ep. 3: The Case for Slow Mornings,4170
+5892,288,Ep. 4: What Makes a Good Question,2480
+5893,288,Ep. 5: Inside a Failed Launch,1630
+5894,289,Ep. 1: Building in Public,4680
+5895,289,Ep. 2: The Truth About Data Privacy,2510
+5896,289,Ep. 3: Stories from the Archive,1430
+5897,289,Ep. 4: Ten Questions with a Founder,1030
+5898,289,Ep. 5: Ask Me Anything,2520
+5899,289,Ep. 6: Year in Review,3730
+5900,289,Ep. 7: How We Learn Languages,4860
+5901,289,Ep. 8: Ask Me Anything,1730
+5902,289,Ep. 9: The Truth About Data Privacy,1470
+5903,290,Ep. 1: Behind the Mixing Desk,3740
+5904,290,"Ep. 2: Small Habits, Big Changes",1150
+5905,290,Ep. 3: Roundtable Rewind,6160
+5906,290,Ep. 4: The Honest Review,2050
+5907,290,Ep. 5: Ten Years Later,4240
+5908,290,Ep. 6: Unfiltered,3090
+5909,290,Ep. 7: The Case for Slow Mornings,4150
+5910,290,Ep. 8: What Nobody Tells You About Burnout,2740
+5911,290,Ep. 9: The Overnight Shift,3070
+5912,291,"Ep. 1: Small Habits, Big Changes",5760
+5913,291,Ep. 2: Ten Questions with a Founder,2330
+5914,291,Ep. 3: Letters from Listeners,1580
+5915,291,Ep. 4: The Case for Slow Mornings,3720
+5916,291,Ep. 5: The Science of Focus,2140
+5917,291,Ep. 6: The Case for Slow Mornings,2510
+5918,291,Ep. 7: Stories from the Archive,2720
+5919,292,Ep. 1: Behind the Mixing Desk,7200
+5920,292,Ep. 2: The Truth About Data Privacy,1970
+5921,292,Ep. 3: Courtroom Confessions,3790
+5922,292,Ep. 4: The Quiet Rise of Local News,4580
+5923,292,Ep. 5: Stories from the Archive,2580
+5924,292,Ep. 6: When Experts Disagree,1070
+5925,292,"Ep. 7: Small Habits, Big Changes",1150
+5926,292,Ep. 8: Courtroom Confessions,2840
+5927,292,Ep. 9: The Truth About Data Privacy,1300
+5928,292,Ep. 10: Courtroom Confessions,2430
+5929,292,Ep. 11: Cold Open: The Missing Tape,2150
+5930,292,Ep. 12: What Nobody Tells You About Burnout,3170
+5931,292,Ep. 13: What Makes a Good Question,1670
+5932,292,Ep. 14: Courtroom Confessions,4090
+5933,292,Ep. 15: The Case for Slow Mornings,2810
+5934,292,Ep. 16: A Brief History of Money,3200
+5935,293,Ep. 1: How We Learn Languages,2400
+5936,293,Ep. 2: A Brief History of Money,1660
+5937,293,Ep. 3: Year in Review,6090
+5938,293,Ep. 4: Stories from the Archive,4830
+5939,293,Ep. 5: Inside a Failed Launch,2200
+5940,293,Ep. 6: The Science of Focus,3330
+5941,294,Ep. 1: Year in Review,4020
+5942,294,Ep. 2: How We Learn Languages,3890
+5943,294,Ep. 3: The Truth About Data Privacy,5500
+5944,294,Ep. 4: What Nobody Tells You About Burnout,2430
+5945,294,Ep. 5: Building in Public,1890
+5946,294,Ep. 6: The Truth About Data Privacy,5180
+5947,294,Ep. 7: Ten Years Later,1520
+5948,294,Ep. 8: Inside a Failed Launch,4950
+5949,294,Ep. 9: Letters from Listeners,3170
+5950,294,Ep. 10: Why Sleep Beats Hustle,1950
+5951,294,Ep. 11: A Conversation About Trust,2540
+5952,295,Ep. 1: The Money Episode,2550
+5953,295,Ep. 2: The Quiet Rise of Local News,1080
+5954,295,Ep. 3: Year in Review,2770
+5955,295,Ep. 4: Inside a Failed Launch,2330
+5956,295,Ep. 5: Beginner's Guide,1600
+5957,296,Ep. 1: What Nobody Tells You About Burnout,3320
+5958,296,Ep. 2: Ask Me Anything,3020
+5959,296,Ep. 3: Behind the Mixing Desk,6100
+5960,296,"Ep. 4: Small Habits, Big Changes",1210
+5961,296,Ep. 5: Listener Mailbag,1880
+5962,296,Ep. 6: The Quiet Rise of Local News,2320
+5963,296,Ep. 7: What Makes a Good Question,1270
+5964,296,Ep. 8: A Brief History of Money,2380
+5965,296,Ep. 9: A Brief History of Money,5670
+5966,296,Ep. 10: Letters from Listeners,4050
+5967,296,Ep. 11: Mind Over Marathon,1350
+5968,296,Ep. 12: A Conversation About Trust,3320
+5969,296,Ep. 13: Ask Me Anything,3900
+5970,296,Ep. 14: Courtroom Confessions,2420
+5971,296,Ep. 15: Ten Years Later,1280
+5972,296,Ep. 16: Off the Record,3490
+5973,296,Ep. 17: Off the Record,1970
+5974,296,Ep. 18: How Podcasts Get Made,1440
+5975,296,"Ep. 19: Small Habits, Big Changes",1790
+5976,296,Ep. 20: The Case Reopened,3600
+5977,296,Ep. 21: A Deep Dive into Sourdough,2480
+5978,296,Ep. 22: The Science of Focus,2080
+5979,296,Ep. 23: A Conversation About Trust,1160
+5980,297,Ep. 1: The Case Reopened,4420
+5981,297,Ep. 2: The Last Interview,2250
+5982,297,Ep. 3: The Overnight Shift,2290
+5983,297,Ep. 4: What Nobody Tells You About Burnout,2360
+5984,297,Ep. 5: The Science of Focus,720
+5985,297,Ep. 6: Stories from the Archive,2630
+5986,297,Ep. 7: The Truth About Data Privacy,4680
+5987,298,Ep. 1: Lessons from the Road,3700
+5988,298,Ep. 2: Listener Mailbag,4190
+5989,298,Ep. 3: A Deep Dive into Sourdough,2130
+5990,298,Ep. 4: Ten Questions with a Founder,2620
+5991,299,Ep. 1: Beginner's Guide,2190
+5992,299,Ep. 2: Why Sleep Beats Hustle,2790
+5993,299,Ep. 3: Listener Mailbag,2630
+5994,300,Ep. 1: The Money Episode,3920
+5995,300,Ep. 2: Why Sleep Beats Hustle,3410
+5996,300,Ep. 3: How We Learn Languages,3150
+5997,300,Ep. 4: The Overnight Shift,2580
+5998,300,Ep. 5: Ask Me Anything,2300
+5999,300,Ep. 6: The Quiet Rise of Local News,2430
+6000,300,Ep. 7: Why Sleep Beats Hustle,4970
+6001,300,Ep. 8: Lessons from the Road,2390
+6002,300,Ep. 9: A Deep Dive into Sourdough,4630
+6003,301,Ep. 1: The Case for Slow Mornings,3440
+6004,301,Ep. 2: The Truth About Data Privacy,2070
+6005,301,"Ep. 3: Small Habits, Big Changes",2780
+6006,301,Ep. 4: The Case for Slow Mornings,1770
+6007,301,Ep. 5: How We Learn Languages,2540
+6008,301,Ep. 6: Year in Review,2020
+6009,301,Ep. 7: Behind the Mixing Desk,3600
+6010,301,Ep. 8: How We Learn Languages,3710
+6011,301,Ep. 9: The Case Reopened,2110
+6012,301,Ep. 10: Inside a Failed Launch,2480
+6013,301,Ep. 11: How We Learn Languages,1370
+6014,301,Ep. 12: Roundtable Rewind,2560
+6015,301,Ep. 13: A Conversation About Trust,7200
+6016,301,Ep. 14: Ask Me Anything,3300
+6017,301,Ep. 15: Stories from the Archive,2680
+6018,302,Ep. 1: The Case for Slow Mornings,1520
+6019,302,Ep. 2: The Money Episode,1090
+6020,302,Ep. 3: The Last Interview,2340
+6021,302,Ep. 4: The Case for Slow Mornings,930
+6022,302,Ep. 5: Inside a Failed Launch,2140
+6023,302,Ep. 6: The Quiet Rise of Local News,2170
+6024,302,Ep. 7: Lessons from the Road,2050
+6025,302,Ep. 8: How Podcasts Get Made,5210
+6026,302,Ep. 9: Stories from the Archive,1860
+6027,302,Ep. 10: Year in Review,2320
+6028,302,Ep. 11: Rethinking the Morning Routine,1690
+6029,302,Ep. 12: Mind Over Marathon,1690
+6030,303,Ep. 1: Roundtable Rewind,1980
+6031,303,Ep. 2: Ask Me Anything,1460
+6032,303,Ep. 3: Off the Record,2530
+6033,303,Ep. 4: A Conversation About Trust,980
+6034,303,Ep. 5: The Truth About Data Privacy,3540
+6035,303,Ep. 6: The Science of Focus,2940
+6036,304,Ep. 1: The Overnight Shift,4210
+6037,304,Ep. 2: The Case for Slow Mornings,4600
+6038,304,Ep. 3: Behind the Mixing Desk,3370
+6039,304,Ep. 4: The Overnight Shift,2580
+6040,304,Ep. 5: When Experts Disagree,1860
+6041,305,Ep. 1: The Last Interview,2510
+6042,305,Ep. 2: When Experts Disagree,2870
+6043,305,Ep. 3: Why Sleep Beats Hustle,1780
+6044,305,Ep. 4: Letters from Listeners,2890
+6045,305,Ep. 5: The Overnight Shift,2250
+6046,305,Ep. 6: Courtroom Confessions,1240
+6047,305,Ep. 7: Lessons from the Road,1430
+6048,305,Ep. 8: Behind the Mixing Desk,2890
+6049,305,Ep. 9: Behind the Mixing Desk,2640
+6050,306,Ep. 1: The Algorithm Made Me Do It,3360
+6051,306,Ep. 2: Ten Years Later,3880
+6052,306,Ep. 3: Inside a Failed Launch,2630
+6053,306,Ep. 4: Behind the Mixing Desk,3930
+6054,307,Ep. 1: Letters from Listeners,2840
+6055,307,Ep. 2: The Overnight Shift,4250
+6056,307,Ep. 3: Why Sleep Beats Hustle,2100
+6057,307,Ep. 4: Year in Review,2090
+6058,307,"Ep. 5: Small Habits, Big Changes",4860
+6059,307,Ep. 6: Inside a Failed Launch,1240
+6060,307,Ep. 7: Why Sleep Beats Hustle,1410
+6061,307,Ep. 8: When Experts Disagree,1430
+6062,307,Ep. 9: The Quiet Rise of Local News,2070
+6063,307,Ep. 10: When Experts Disagree,1190
+6064,307,Ep. 11: The Quiet Rise of Local News,3250
+6065,307,Ep. 12: Off the Record,3850
+6066,307,Ep. 13: Lessons from the Road,2350
+6067,307,Ep. 14: Rethinking the Morning Routine,2360
+6068,307,Ep. 15: Beginner's Guide,670
+6069,307,Ep. 16: Mind Over Marathon,1560
+6070,307,Ep. 17: How Podcasts Get Made,1470
+6071,307,Ep. 18: The Case for Slow Mornings,2130
+6072,307,Ep. 19: Rethinking the Morning Routine,1780
+6073,308,Ep. 1: Lessons from the Road,2470
+6074,308,Ep. 2: A Deep Dive into Sourdough,2150
+6075,308,Ep. 3: The Truth About Data Privacy,1950
+6076,308,Ep. 4: Building in Public,2390
+6077,308,Ep. 5: Stories from the Archive,1090
+6078,308,Ep. 6: Listener Mailbag,1950
+6079,308,Ep. 7: How We Learn Languages,4230
+6080,308,Ep. 8: Roundtable Rewind,4060
+6081,308,Ep. 9: A Brief History of Money,1520
+6082,308,Ep. 10: The Case for Slow Mornings,1370
+6083,308,Ep. 11: Rethinking the Morning Routine,1740
+6084,308,Ep. 12: The Last Interview,4680
+6085,308,Ep. 13: Lessons from the Road,1430
+6086,308,Ep. 14: Inside a Failed Launch,2310
+6087,308,Ep. 15: Behind the Mixing Desk,3120
+6088,308,Ep. 16: Ten Questions with a Founder,1160
+6089,309,Ep. 1: Ten Years Later,2990
+6090,309,Ep. 2: Letters from Listeners,1960
+6091,309,Ep. 3: When Experts Disagree,2580
+6092,309,Ep. 4: The Truth About Data Privacy,2250
+6093,309,Ep. 5: The Overnight Shift,2030
+6094,310,Ep. 1: When Experts Disagree,2720
+6095,310,Ep. 2: Building in Public,1790
+6096,310,Ep. 3: Off the Record,2850
+6097,310,Ep. 4: The Science of Focus,5200
+6098,311,Ep. 1: What Nobody Tells You About Burnout,4140
+6099,311,Ep. 2: The Science of Focus,1820
+6100,311,Ep. 3: What Makes a Good Question,2150
+6101,311,Ep. 4: The Case for Slow Mornings,2240
+6102,312,Ep. 1: Beginner's Guide,4240
+6103,312,Ep. 2: The Truth About Data Privacy,3570
+6104,312,Ep. 3: Rethinking the Morning Routine,3200
+6105,312,Ep. 4: Off the Record,2650
+6106,312,Ep. 5: Letters from Listeners,1310
+6107,313,Ep. 1: Mind Over Marathon,2240
+6108,313,Ep. 2: Rethinking the Morning Routine,3170
+6109,313,Ep. 3: How We Learn Languages,1800
+6110,313,Ep. 4: Behind the Mixing Desk,1470
+6111,313,Ep. 5: Inside a Failed Launch,2330
+6112,314,Ep. 1: Rethinking the Morning Routine,5120
+6113,314,Ep. 2: Courtroom Confessions,3110
+6114,314,Ep. 3: Stories from the Archive,2360
+6115,314,Ep. 4: How Podcasts Get Made,3940
+6116,314,Ep. 5: Ask Me Anything,2250
+6117,314,Ep. 6: The Last Interview,1470
+6118,314,Ep. 7: Behind the Mixing Desk,7090
+6119,314,Ep. 8: Stories from the Archive,2860
+6120,314,Ep. 9: Courtroom Confessions,2270
+6121,314,Ep. 10: Chasing the Final Whistle,3010
+6122,314,Ep. 11: Ten Years Later,1880
+6123,314,Ep. 12: The Science of Focus,1780
+6125,314,Ep. 14: Building in Public,1950
+6126,314,Ep. 15: The Overnight Shift,2480
+6127,315,Ep. 1: The Truth About Data Privacy,2210
+6128,315,Ep. 2: Ten Years Later,2620
+6129,315,Ep. 3: What Makes a Good Question,3360
+6130,315,Ep. 4: A Deep Dive into Sourdough,3070
+6131,316,Ep. 1: How Podcasts Get Made,2150
+6132,316,Ep. 2: Building in Public,1500
+6133,316,Ep. 3: The Money Episode,1830
+6134,316,Ep. 4: Chasing the Final Whistle,1680
+6135,316,Ep. 5: Courtroom Confessions,2500
+6136,316,Ep. 6: Cold Open: The Missing Tape,1130
+6137,316,Ep. 7: Behind the Mixing Desk,3470
+6138,317,Ep. 1: Stories from the Archive,1640
+6139,317,Ep. 2: Letters from Listeners,1460
+6140,317,Ep. 3: What Nobody Tells You About Burnout,4450
+6141,317,Ep. 4: The Money Episode,2000
+6142,318,Ep. 1: The Case for Slow Mornings,3880
+6144,318,Ep. 3: The Money Episode,7200
+6145,318,Ep. 4: Why Sleep Beats Hustle,710
+6146,318,Ep. 5: The Truth About Data Privacy,1730
+6147,318,Ep. 6: Year in Review,2130
+6148,318,Ep. 7: The Quiet Rise of Local News,3450
+6149,318,Ep. 8: The Last Interview,2280
+6150,318,Ep. 9: Unfiltered,2220
+6151,318,Ep. 10: Chasing the Final Whistle,3020
+6152,318,Ep. 11: Unfiltered,1140
+6153,319,Ep. 1: The Truth About Data Privacy,5880
+6154,319,Ep. 2: The Case Reopened,2250
+6155,319,Ep. 3: Courtroom Confessions,2000
+6156,319,Ep. 4: How We Learn Languages,5320
+6157,320,Ep. 1: Beginner's Guide,3110
+6158,320,Ep. 2: Behind the Mixing Desk,1280
+6159,320,Ep. 3: The Last Interview,2000
+6160,320,Ep. 4: A Brief History of Money,1100
+6161,320,Ep. 5: Cold Open: The Missing Tape,3470
+6162,320,Ep. 6: The Last Interview,4690
+6163,320,Ep. 7: The Last Interview,5440
+6164,320,Ep. 8: How We Learn Languages,2920
+6165,320,Ep. 9: Ten Questions with a Founder,1370
+6166,321,Ep. 1: Lessons from the Road,1910
+6167,321,Ep. 2: Building in Public,1470
+6168,321,Ep. 3: Chasing the Final Whistle,1940
+6169,321,Ep. 4: Stories from the Archive,2070
+6170,321,Ep. 5: The Algorithm Made Me Do It,1680
+6171,321,Ep. 6: Lessons from the Road,5230
+6172,321,Ep. 7: When Experts Disagree,4960
+6173,321,Ep. 8: A Deep Dive into Sourdough,1510
+6174,322,Ep. 1: Chasing the Final Whistle,1920
+6175,322,Ep. 2: Ask Me Anything,2050
+6176,322,Ep. 3: What Makes a Good Question,4710
+6177,322,Ep. 4: Off the Record,4100
+6178,322,Ep. 5: Stories from the Archive,2600
+6179,322,Ep. 6: The Money Episode,1680
+6180,322,Ep. 7: A Conversation About Trust,1430
+6181,322,Ep. 8: Ask Me Anything,1970
+6182,322,Ep. 9: The Truth About Data Privacy,1010
+6183,322,Ep. 10: Building in Public,2350
+6184,322,Ep. 11: The Case Reopened,3970
+6185,322,Ep. 12: Ten Years Later,1840
+6186,322,Ep. 13: How We Learn Languages,2950
+6187,322,Ep. 14: Beginner's Guide,840
+6188,323,Ep. 1: A Conversation About Trust,2180
+6189,323,Ep. 2: Chasing the Final Whistle,5470
+6190,323,Ep. 3: A Conversation About Trust,3620
+6191,323,Ep. 4: Ask Me Anything,2290
+6192,323,Ep. 5: What Makes a Good Question,1290
+6193,323,Ep. 6: How Podcasts Get Made,3130
+6194,323,Ep. 7: Listener Mailbag,5350
+6195,323,Ep. 8: Listener Mailbag,3770
+6196,323,Ep. 9: Unfiltered,1520
+6197,324,"Ep. 1: Small Habits, Big Changes",1290
+6198,324,Ep. 2: The Case Reopened,1690
+6199,324,Ep. 3: Inside a Failed Launch,4670
+6200,324,Ep. 4: The Money Episode,2260
+6201,325,Ep. 1: What Nobody Tells You About Burnout,3030
+6202,325,Ep. 2: Stories from the Archive,2090
+6203,325,Ep. 3: The Case Reopened,3230
+6204,325,Ep. 4: Ten Years Later,2030
+6205,325,Ep. 5: Letters from Listeners,3280
+6206,326,Ep. 1: Chasing the Final Whistle,1670
+6207,326,Ep. 2: The Last Interview,3140
+6208,326,Ep. 3: The Truth About Data Privacy,2990
+6209,326,Ep. 4: What Nobody Tells You About Burnout,1950
+6210,326,Ep. 5: The Science of Focus,5230
+6211,326,Ep. 6: The Science of Focus,4810
+6212,327,Ep. 1: The Algorithm Made Me Do It,2010
+6213,327,Ep. 2: What Nobody Tells You About Burnout,2090
+6214,327,Ep. 3: Ask Me Anything,2040
+6215,327,Ep. 4: How Podcasts Get Made,1800
+6216,327,Ep. 5: Inside a Failed Launch,2340
+6217,327,Ep. 6: A Conversation About Trust,5310
+6218,327,Ep. 7: The Overnight Shift,3030
+6219,327,Ep. 8: The Science of Focus,6090
+6220,327,Ep. 9: Rethinking the Morning Routine,2130
+6221,327,Ep. 10: Year in Review,1410
+6222,328,Ep. 1: Ask Me Anything,1690
+6223,328,Ep. 2: Unfiltered,2290
+6224,328,Ep. 3: Courtroom Confessions,4830
+6225,328,Ep. 4: Off the Record,4030
+6226,329,Ep. 1: How Podcasts Get Made,1420
+6227,329,Ep. 2: The Truth About Data Privacy,4790
+6228,329,Ep. 3: Building in Public,1450
+6229,329,"Ep. 4: Small Habits, Big Changes",1080
+6230,329,Ep. 5: Year in Review,1240
+6231,329,Ep. 6: Roundtable Rewind,1810
+6232,329,Ep. 7: Courtroom Confessions,2020
+6233,329,Ep. 8: A Conversation About Trust,2810
+6234,329,Ep. 9: The Algorithm Made Me Do It,2470
+6235,329,Ep. 10: Listener Mailbag,5690
+6236,329,Ep. 11: The Algorithm Made Me Do It,2850
+6237,329,Ep. 12: Ask Me Anything,1180
+6238,329,"Ep. 13: Small Habits, Big Changes",1930
+6239,329,Ep. 14: Listener Mailbag,3850
+6240,329,Ep. 15: What Nobody Tells You About Burnout,3160
+6241,329,Ep. 16: Ten Years Later,3240
+6242,329,Ep. 17: Roundtable Rewind,3920
+6243,329,Ep. 18: What Nobody Tells You About Burnout,1700
+6244,329,Ep. 19: The Science of Focus,2010
+6245,329,Ep. 20: Unfiltered,2800
+6246,330,Ep. 1: Lessons from the Road,2450
+6247,330,Ep. 2: Listener Mailbag,1470
+6248,330,Ep. 3: Inside a Failed Launch,2440
+6249,330,Ep. 4: A Conversation About Trust,1880
+6250,330,Ep. 5: A Brief History of Money,2540
+6251,330,Ep. 6: The Truth About Data Privacy,1810
+6252,330,Ep. 7: Chasing the Final Whistle,1520
+6253,330,Ep. 8: The Honest Review,6890
+6254,330,Ep. 9: The Money Episode,2710
+6255,330,Ep. 10: Chasing the Final Whistle,4060
+6256,330,Ep. 11: The Money Episode,750
+6257,330,Ep. 12: Chasing the Final Whistle,2000
+6258,330,Ep. 13: Courtroom Confessions,2150
+6259,330,Ep. 14: The Money Episode,2630
+6260,330,Ep. 15: Letters from Listeners,1430
+6261,330,Ep. 16: The Truth About Data Privacy,2870
+6262,330,Ep. 17: The Case for Slow Mornings,2800
+6263,330,Ep. 18: Year in Review,1890
+6264,330,Ep. 19: Unfiltered,2290
+6265,330,Ep. 20: The Money Episode,5330
+6266,330,"Ep. 21: Small Habits, Big Changes",3350
+6267,330,Ep. 22: Mind Over Marathon,2330
+6268,330,Ep. 23: What Nobody Tells You About Burnout,3180
+6269,330,Ep. 24: Chasing the Final Whistle,2090
+6270,330,Ep. 25: Unfiltered,600
+6271,330,Ep. 26: A Conversation About Trust,4250
+6272,330,Ep. 27: The Overnight Shift,5610
+6273,330,Ep. 28: Stories from the Archive,2380
+6274,330,Ep. 29: The Case Reopened,1980
+6275,330,Ep. 30: The Case Reopened,2410
+6276,330,"Ep. 31: Small Habits, Big Changes",5030
+6277,330,Ep. 32: Mind Over Marathon,6570
+6278,330,Ep. 33: The Quiet Rise of Local News,2380
+6279,330,Ep. 34: Listener Mailbag,1340
+6280,330,Ep. 35: The Money Episode,2480
+6281,330,Ep. 36: Why Sleep Beats Hustle,2100
+6282,330,Ep. 37: Stories from the Archive,1840
+6283,330,Ep. 38: Ten Questions with a Founder,2560
+6284,330,Ep. 39: The Science of Focus,3910
+6285,330,Ep. 40: The Last Interview,2280
+6286,330,Ep. 41: The Last Interview,2190
+6287,330,Ep. 42: Unfiltered,2250
+6288,330,Ep. 43: Unfiltered,3370
+6289,330,Ep. 44: Unfiltered,1610
+6290,330,Ep. 45: When Experts Disagree,2400
+6291,330,Ep. 46: Lessons from the Road,2530
+6292,330,Ep. 47: The Honest Review,2160
+6293,330,Ep. 48: Lessons from the Road,3430
+6294,330,Ep. 49: A Deep Dive into Sourdough,2160
+6295,330,Ep. 50: Inside a Failed Launch,2580
+6296,330,Ep. 51: The Truth About Data Privacy,1500
+6297,330,Ep. 52: A Brief History of Money,2360
+6298,330,Ep. 53: Listener Mailbag,1490
+6299,330,Ep. 54: Behind the Mixing Desk,2020
+6300,330,Ep. 55: When Experts Disagree,3660
+6301,330,Ep. 56: Roundtable Rewind,2300
+6302,330,Ep. 57: How We Learn Languages,2500
+6303,330,Ep. 58: Rethinking the Morning Routine,1390
+6304,330,Ep. 59: Letters from Listeners,1240
+6305,330,Ep. 60: Rethinking the Morning Routine,1480
+6306,330,Ep. 61: Why Sleep Beats Hustle,1720
+6307,330,Ep. 62: The Truth About Data Privacy,2960
+6308,330,Ep. 63: Beginner's Guide,3370
+6309,330,Ep. 64: A Conversation About Trust,1510
+6310,330,Ep. 65: How Podcasts Get Made,2450
+6311,330,Ep. 66: How We Learn Languages,6840
+6312,330,Ep. 67: The Truth About Data Privacy,1830
+6313,330,Ep. 68: Rethinking the Morning Routine,3260
+6314,330,Ep. 69: The Overnight Shift,1150
+6315,330,Ep. 70: The Overnight Shift,1640
+6316,330,Ep. 71: Ten Years Later,1980
+6317,330,Ep. 72: The Case Reopened,2060
+6318,330,Ep. 73: The Overnight Shift,4510
+6319,330,Ep. 74: Roundtable Rewind,1260
+6320,330,Ep. 75: The Case for Slow Mornings,3840
+6321,331,Ep. 1: Beginner's Guide,2360
+6322,331,Ep. 2: The Algorithm Made Me Do It,1300
+6323,331,Ep. 3: Behind the Mixing Desk,2160
+6324,331,Ep. 4: What Nobody Tells You About Burnout,2630
+6325,331,Ep. 5: The Quiet Rise of Local News,1270
+6326,331,Ep. 6: The Last Interview,2520
+6327,331,Ep. 7: The Algorithm Made Me Do It,2610
+6328,331,Ep. 8: Courtroom Confessions,1970
+6329,331,Ep. 9: Roundtable Rewind,1730
+6330,331,Ep. 10: Listener Mailbag,2200
+6331,331,Ep. 11: When Experts Disagree,2300
+6332,331,Ep. 12: What Makes a Good Question,960
+6333,331,Ep. 13: Ten Years Later,1860
+6334,331,Ep. 14: Rethinking the Morning Routine,2550
+6335,332,Ep. 1: Courtroom Confessions,4110
+6336,332,Ep. 2: The Honest Review,3370
+6337,332,Ep. 3: Off the Record,4470
+6338,332,Ep. 4: Lessons from the Road,5180
+6339,332,Ep. 5: When Experts Disagree,5510
+6340,332,Ep. 6: Lessons from the Road,3290
+6341,332,Ep. 7: A Conversation About Trust,2180
+6342,332,Ep. 8: A Brief History of Money,2060
+6343,332,Ep. 9: Letters from Listeners,3170
+6344,333,Ep. 1: What Makes a Good Question,2200
+6345,333,Ep. 2: The Truth About Data Privacy,830
+6346,333,Ep. 3: Ask Me Anything,2170
+6347,333,Ep. 4: The Last Interview,2940
+6348,333,Ep. 5: Ask Me Anything,2740
+6349,333,Ep. 6: Roundtable Rewind,4590
+6350,334,Ep. 1: The Honest Review,7050
+6351,334,Ep. 2: The Last Interview,3910
+6352,334,Ep. 3: Ten Years Later,4550
+6353,334,Ep. 4: How We Learn Languages,1410
+6354,334,Ep. 5: The Algorithm Made Me Do It,4590
+6355,334,Ep. 6: Beginner's Guide,1030
+6356,335,Ep. 1: Courtroom Confessions,3040
+6357,335,Ep. 2: Rethinking the Morning Routine,5820
+6358,335,Ep. 3: The Honest Review,4950
+6359,335,Ep. 4: A Brief History of Money,1860
+6360,335,Ep. 5: The Quiet Rise of Local News,1380
+6361,336,Ep. 1: The Quiet Rise of Local News,1470
+6362,336,Ep. 2: The Algorithm Made Me Do It,1450
+6363,336,Ep. 3: Inside a Failed Launch,3340
+6364,336,Ep. 4: A Deep Dive into Sourdough,1390
+6365,336,Ep. 5: The Overnight Shift,1890
+6366,337,Ep. 1: Mind Over Marathon,2110
+6367,337,Ep. 2: The Truth About Data Privacy,2430
+6368,337,Ep. 3: Mind Over Marathon,3900
+6369,337,Ep. 4: Beginner's Guide,2080
+6370,337,Ep. 5: Behind the Mixing Desk,2480
+6371,337,Ep. 6: Off the Record,2960
+6372,337,Ep. 7: The Science of Focus,1600
+6373,337,Ep. 8: When Experts Disagree,1730
+6374,337,Ep. 9: The Truth About Data Privacy,1700
+6375,337,Ep. 10: Behind the Mixing Desk,3290
+6376,337,Ep. 11: Behind the Mixing Desk,1170
+6377,337,Ep. 12: Unfiltered,2060
+6378,337,Ep. 13: The Truth About Data Privacy,1240
+6379,337,Ep. 14: The Algorithm Made Me Do It,1820
+6380,337,Ep. 15: Stories from the Archive,2010
+6381,337,Ep. 16: What Makes a Good Question,2560
+6382,337,Ep. 17: The Algorithm Made Me Do It,4660
+6383,337,Ep. 18: Lessons from the Road,2980
+6384,337,Ep. 19: The Science of Focus,2500
+6385,337,Ep. 20: The Truth About Data Privacy,2530
+6386,337,Ep. 21: Ask Me Anything,1830
+6387,337,Ep. 22: Off the Record,3380
+6388,337,Ep. 23: The Case for Slow Mornings,4690
+6389,337,Ep. 24: Unfiltered,4290
+6390,337,Ep. 25: A Deep Dive into Sourdough,2130
+6391,337,Ep. 26: Off the Record,3010
+6392,337,Ep. 27: The Quiet Rise of Local News,5110
+6393,337,Ep. 28: Unfiltered,2480
+6394,337,Ep. 29: Roundtable Rewind,1950
+6395,337,Ep. 30: Mind Over Marathon,1390
+6396,337,Ep. 31: Listener Mailbag,1650
+6397,337,Ep. 32: Off the Record,3930
+6398,338,Ep. 1: Ask Me Anything,2540
+6399,338,Ep. 2: The Truth About Data Privacy,4020
+6400,338,Ep. 3: How We Learn Languages,5950
+6401,338,Ep. 4: Roundtable Rewind,1980
+6402,338,Ep. 5: A Brief History of Money,3100
+6403,339,Ep. 1: The Money Episode,3320
+6404,339,Ep. 2: What Nobody Tells You About Burnout,3750
+6405,339,Ep. 3: Roundtable Rewind,3030
+6406,339,Ep. 4: Unfiltered,3030
+6407,339,Ep. 5: Ten Years Later,5800
+6408,340,Ep. 1: Cold Open: The Missing Tape,1060
+6409,340,Ep. 2: Courtroom Confessions,7200
+6410,340,Ep. 3: Roundtable Rewind,4700
+6411,340,Ep. 4: Listener Mailbag,2420
+6412,340,Ep. 5: The Overnight Shift,1760
+6413,340,Ep. 6: Why Sleep Beats Hustle,3180
+6415,340,Ep. 8: What Nobody Tells You About Burnout,2920
+6416,340,Ep. 9: Letters from Listeners,900
+6417,340,Ep. 10: The Case for Slow Mornings,2300
+6418,341,Ep. 1: Cold Open: The Missing Tape,2650
+6419,341,Ep. 2: The Case Reopened,3690
+6420,341,Ep. 3: Mind Over Marathon,2450
+6421,341,Ep. 4: Behind the Mixing Desk,4080
+6422,341,Ep. 5: The Case Reopened,3120
+6423,341,Ep. 6: Lessons from the Road,2060
+6424,341,Ep. 7: When Experts Disagree,2790
+6425,341,Ep. 8: Behind the Mixing Desk,4160
+6426,341,Ep. 9: Inside a Failed Launch,2250
+6427,341,Ep. 10: A Conversation About Trust,3550
+6429,341,Ep. 12: The Quiet Rise of Local News,1750
+6430,341,Ep. 13: Inside a Failed Launch,3490
+6431,341,Ep. 14: Behind the Mixing Desk,2350
+6432,342,Ep. 1: Year in Review,1120
+6433,342,Ep. 2: Courtroom Confessions,3480
+6434,342,Ep. 3: Year in Review,2780
+6435,342,Ep. 4: Beginner's Guide,4190
+6436,342,Ep. 5: Ask Me Anything,2350
+6437,343,Ep. 1: Behind the Mixing Desk,2220
+6438,343,Ep. 2: Stories from the Archive,4190
+6439,343,Ep. 3: The Quiet Rise of Local News,1310
+6440,343,Ep. 4: Ask Me Anything,3810
+6441,343,Ep. 5: Ten Years Later,2200
+6442,343,Ep. 6: A Brief History of Money,2890
+6443,343,Ep. 7: The Last Interview,2800
+6444,344,Ep. 1: Roundtable Rewind,3080
+6445,344,Ep. 2: The Honest Review,1540
+6446,344,Ep. 3: Cold Open: The Missing Tape,4050
+6447,344,Ep. 4: A Brief History of Money,2600
+6448,345,Ep. 1: Beginner's Guide,2270
+6449,345,Ep. 2: How Podcasts Get Made,2610
+6450,345,Ep. 3: Unfiltered,2040
+6451,345,Ep. 4: The Case Reopened,1270
+6452,345,Ep. 5: Year in Review,2580
+6453,346,Ep. 1: Ten Years Later,1140
+6454,346,Ep. 2: Stories from the Archive,2330
+6455,346,Ep. 3: The Last Interview,3020
+6456,346,Ep. 4: Mind Over Marathon,1670
+6457,346,Ep. 5: Listener Mailbag,1690
+6458,346,Ep. 6: Roundtable Rewind,2420
+6459,346,"Ep. 7: Small Habits, Big Changes",2560
+6460,346,Ep. 8: Rethinking the Morning Routine,1980
+6461,347,Ep. 1: Ask Me Anything,2040
+6462,347,Ep. 2: The Case Reopened,1690
+6463,347,Ep. 3: Beginner's Guide,1860
+6464,347,Ep. 4: The Honest Review,2900
+6465,348,Ep. 1: Stories from the Archive,1280
+6466,348,Ep. 2: The Last Interview,1590
+6467,348,Ep. 3: The Overnight Shift,3610
+6468,348,Ep. 4: Rethinking the Morning Routine,1960
+6469,348,Ep. 5: Mind Over Marathon,4950
+6470,348,Ep. 6: The Last Interview,3710
+6471,348,Ep. 7: A Brief History of Money,2910
+6472,348,Ep. 8: Building in Public,3160
+6473,348,Ep. 9: Ten Questions with a Founder,4130
+6474,348,Ep. 10: Off the Record,5390
+6475,348,Ep. 11: The Algorithm Made Me Do It,3510
+6476,348,Ep. 12: Rethinking the Morning Routine,2680
+6477,348,Ep. 13: The Science of Focus,2550
+6478,348,Ep. 14: The Overnight Shift,2300
+6479,349,Ep. 1: A Brief History of Money,2650
+6480,349,Ep. 2: Mind Over Marathon,2790
+6481,349,"Ep. 3: Small Habits, Big Changes",2420
+6482,349,Ep. 4: Inside a Failed Launch,3230
+6483,349,Ep. 5: The Case for Slow Mornings,2580
+6484,349,Ep. 6: The Last Interview,5370
+6485,349,Ep. 7: Lessons from the Road,2250
+6486,350,Ep. 1: A Brief History of Money,2050
+6487,350,Ep. 2: The Algorithm Made Me Do It,1920
+6488,350,Ep. 3: The Science of Focus,4470
+6489,350,Ep. 4: Off the Record,2930
+6490,350,Ep. 5: Rethinking the Morning Routine,3170
+6491,350,Ep. 6: The Case for Slow Mornings,2480
+6492,350,Ep. 7: Building in Public,2790
+6493,350,Ep. 8: Ask Me Anything,1960
+6494,350,Ep. 9: Ten Years Later,2630
+6495,350,Ep. 10: A Deep Dive into Sourdough,3140
+6496,350,Ep. 11: Cold Open: The Missing Tape,3300
+6497,350,Ep. 12: Beginner's Guide,1590
+6498,350,Ep. 13: Roundtable Rewind,1890
+6499,350,Ep. 14: The Overnight Shift,1480
+6500,350,Ep. 15: Building in Public,1550

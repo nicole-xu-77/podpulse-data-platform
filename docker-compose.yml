@@ -1,0 +1,73 @@
+# Local, AWS-free version of the PodPulse platform:
+#   mysql    - stands in for Amazon RDS for MySQL 8.4 (Medallion staging + star-schema warehouse)
+#   neo4j    - stands in for Neo4j AuraDB (recommendation graph)
+#   pipeline  - runs the whole pipeline once, then exits; results in ./output and dashboard/data
+#   dashboard - Streamlit app on http://localhost:8501, reads dashboard/data/podpulse.duckdb
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?set MYSQL_ROOT_PASSWORD in .env}
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  neo4j:
+    image: neo4j:5-community
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:?set NEO4J_PASSWORD in .env}
+      NEO4J_server_memory_heap_max__size: 1G
+    ports:
+      - "7474:7474"   # Neo4j Browser
+      - "7687:7687"   # Bolt
+    volumes:
+      - neo4j_data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "cypher-shell -u neo4j -p \"$${NEO4J_AUTH#neo4j/}\" 'RETURN 1' > /dev/null"]
+      interval: 5s
+      timeout: 10s
+      retries: 30
+      start_period: 30s
+
+  pipeline:
+    build: .
+    depends_on:
+      mysql:
+        condition: service_healthy
+      neo4j:
+        condition: service_healthy
+    environment:
+      DB_HOST: mysql
+      DB_PORT: "3306"
+      DB_USER: root
+      DB_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+      NEO4J_URI: bolt://neo4j:7687
+      NEO4J_USERNAME: neo4j
+      NEO4J_PASSWORD: ${NEO4J_PASSWORD}
+      PII_SALT: ${PII_SALT:?set PII_SALT in .env}
+      RUN_INGEST: ${RUN_INGEST:-false}
+      PODCASTINDEX_API_KEY: ${PODCASTINDEX_API_KEY:-}
+      PODCASTINDEX_API_SECRET: ${PODCASTINDEX_API_SECRET:-}
+    volumes:
+      - ./output:/app/output
+      - ./dashboard/data:/app/dashboard/data      # the DuckDB file for the dashboard
+
+  dashboard:
+    build: ./dashboard
+    depends_on:
+      pipeline:
+        condition: service_completed_successfully
+    ports:
+      - "8501:8501"   # http://localhost:8501
+    volumes:
+      - ./dashboard/data:/app/data:ro
+
+volumes:
+  mysql_data:
+  neo4j_data:

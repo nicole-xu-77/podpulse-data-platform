@@ -1,0 +1,41 @@
+category_id,category_name,parent_category_id
+1,Business,
+2,Comedy,
+3,Education,
+4,Health & Fitness,
+5,Music,
+6,News,
+7,Society & Culture,
+8,Sports,
+9,Technology,
+10,True Crime,
+11,Entrepreneurship,1
+12,Investing,1
+13,Marketing,1
+14,Improv,2
+15,Satire,2
+16,Stand-Up,2
+17,How To,3
+18,Language Learning,3
+19,Science,3
+20,Fitness,4
+21,Mental Health,4
+22,Nutrition,4
+23,Interviews,5
+24,Music History,5
+25,Reviews,5
+26,Daily News,6
+27,Politics,6
+28,Tech News,6
+29,History,7
+30,Philosophy,7
+31,Relationships,7
+32,Basketball,8
+33,Football,8
+34,Running,8
+35,AI,9
+36,Gadgets,9
+37,Programming,9
+38,Cold Cases,10
+39,Courtroom,10
+40,Investigative,10
